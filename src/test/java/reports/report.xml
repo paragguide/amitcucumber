@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="32.855" tests="4" skipped="0" failures="0" errors="0">
+<testcase classname="Amazon Shopping" name="Testing userid" time="7.129">
+<system-out><![CDATA[
+Given I open browser "chrome" with url "https://www.amazon.in"..............passed
+And click on signin link....................................................passed
+When I enter valid userid "paragguide@yahoo.co.in"..........................passed
+And click submit button.....................................................passed
+Then I should get password textbox..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Amazon Shopping" name="Testing password" time="2.027">
+<system-out><![CDATA[
+Given userid is valid.......................................................passed
+When entered valid passord "GaneshShreshth12#&".............................passed
+Then i should login.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Amazon Shopping" name="Search Products - #2.1" time="20.723">
+<system-out><![CDATA[
+Given i am logged in........................................................passed
+When i search for Mobile in 45000...........................................passed
+Then shows result...........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Amazon Shopping" name="Search Products - #2.2" time="2.533">
+<system-out><![CDATA[
+Given i am logged in........................................................passed
+When i search for Laptop in 120000..........................................passed
+Then shows result...........................................................passed
+]]></system-out>
+</testcase>
+</testsuite>

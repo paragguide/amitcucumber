@@ -1,0 +1,8 @@
+testcases\Runner.class
+testcases\Login.class
+testcases\Shop.class
+core\LoginHook.class
+testcase2\Forget.class
+amazonXpath\AmazonLoginXPath.class
+core\Page.class
+amazonXpath\SearchResultXPath.class
